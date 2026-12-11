@@ -366,17 +366,12 @@ http://localhost:5173
 
 # 👩‍💻 Developed By
 
-## **Sumithra C**
+## **Shriyanka M**
 
 **Information Science & Engineering**
 
 PES College of Engineering, Mandya
 
-📧 Email: *your-email@example.com*
-
-🔗 GitHub: https://github.com/SUMITHRA91
-
-🔗 LinkedIn: *Add your LinkedIn URL*
 
 ---
 
